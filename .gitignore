@@ -1,0 +1,9 @@
+bert-sentiment/
+bert-sentiment-final/
+mbert-final/
+mbert-final-tweets-posneg/
+mbert-finetuned/
+mbert-finetuned-tweets-posneg/
+venv/
+CSVs/
+*.csv
